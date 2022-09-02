@@ -8,7 +8,7 @@ Rules for attending:
 * Be ready to give 1 piece of feedback
 
 Signup for Friday 16.Sept at 12p PST, 3p ET:
-1. Juhan Sonin, 2min on HealthDesignTalk agenda
+1. Juhan Sonin, HealthDesignTalk agenda + Healthcare Design Principles
 2. ?
 3. ?
 
