@@ -9,6 +9,6 @@ Rules for attending:
 
 Signup for Friday 16.Sept at 12p PST, 3p ET:
 1. Juhan Sonin, HealthDesignTalk agenda + Healthcare Design Principles
-2. ?
+2. Sameer Peesapati, Poor ergonomics lead to occupational injury in Dialysis nurses & technicians, + an increased cognitive load
 3. ?
 
